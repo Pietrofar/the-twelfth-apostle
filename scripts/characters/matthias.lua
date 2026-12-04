@@ -17,6 +17,10 @@ local STATS = {
 -- Pillola iniziale: l'effetto viene forzato, cosi' e' sempre Hematemesis (ID 21).
 local STARTING_PILL = PillEffect.PILLEFFECT_HEMATEMESIS
 
+-- The Common Cold normalmente rende la pelle verde: per Matthias togliamo solo
+-- il costume di quell'oggetto (gli altri oggetti che cambiano colore funzionano).
+local COMMON_COLD = CollectibleType.COLLECTIBLE_COMMON_COLD
+
 -- Capelli: costume disegnato sopra la testa (content/costumes2.xml)
 local HAIR_COSTUME = Isaac.GetCostumeIdByPath("gfx/characters/matthias_hair.anm2")
 
@@ -55,6 +59,18 @@ return function(mod)
         if isMatthias(player) and HAIR_COSTUME ~= -1 then
             player:AddNullCostume(HAIR_COSTUME)
         end
+    end)
+
+    -- Toglie il costume (pelle verde) di The Common Cold. Lo rifa' se il numero di copie
+    -- cambia o dopo aver continuato una partita (GetData si azzera al caricamento).
+    mod:AddCallback(ModCallbacks.MC_POST_PEFFECT_UPDATE, function(_, player)
+        if not isMatthias(player) then return end
+        local count = player:GetCollectibleNum(COMMON_COLD)
+        local data = player:GetData()
+        if count > 0 and data.MatthiasColdCount ~= count then
+            player:RemoveCostume(Isaac.GetItemConfig():GetCollectible(COMMON_COLD))
+        end
+        data.MatthiasColdCount = count
     end)
 
     -- Pillola iniziale, solo a inizio partita (non quando si continua una run)
