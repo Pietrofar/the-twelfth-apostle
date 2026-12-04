@@ -1,0 +1,15 @@
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# File creati dal gioco nella cartella della mod
+disable.it
+
+# Build / archivi
+*.zip

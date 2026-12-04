@@ -1,0 +1,6 @@
+<items gfxroot="gfx/items/" version="1">
+	<!--
+	Esempio di oggetto passivo. Lo sprite va in resources/gfx/items/collectibles/.
+	<passive name="My Item" description="Descrizione breve" gfx="collectibles/my_item.png" quality="2" />
+	-->
+</items>

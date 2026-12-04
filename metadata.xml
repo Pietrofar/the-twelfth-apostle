@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+	<name>Mod Tboi</name>
+	<directory>modtboi</directory>
+	<description>Mod per The Binding of Isaac: Repentance / Repentance+.</description>
+	<version>0.1.0</version>
+	<visibility>Private</visibility>
+	<tag id="Lua"/>
+</metadata>

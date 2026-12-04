@@ -1,0 +1,52 @@
+# Mod Tboi
+
+Mod per **The Binding of Isaac: Repentance / Repentance+**.
+
+## Struttura
+
+```
+metadata.xml            Nome, cartella, versione e visibilità della mod (usato da Steam Workshop)
+main.lua                Punto di ingresso: registra la mod e carica gli script
+scripts/
+  core/
+    constants.lua       Costanti e ID dei contenuti personalizzati
+    utils.lua           Funzioni di utilità (log, lista giocatori, ...)
+    save.lua            Salvataggio dati con mod:SaveData / mod:LoadData
+  items/                Uno script per ogni oggetto personalizzato
+content/
+  items.xml             Definizione degli oggetti personalizzati
+  itempools.xml         In quali pool compaiono gli oggetti
+resources/
+  gfx/items/collectibles/  Sprite degli oggetti
+  sfx/                  Effetti sonori
+  music/                Musiche
+```
+
+## Installazione per lo sviluppo
+
+1. Copia (o collega con un link simbolico) questa cartella dentro la cartella `mods` del gioco, con il nome indicato in `<directory>` di `metadata.xml` (`modtboi`):
+   - Windows: `C:\Program Files (x86)\Steam\steamapps\common\The Binding of Isaac Rebirth\mods\modtboi`
+2. Abilita la console di debug: in `Documents\My Games\Binding of Isaac Repentance+\options.ini` (o `...Repentance\options.ini`) imposta `EnableDebugConsole=1`.
+3. Avvia il gioco e controlla che la mod sia attiva nel menu **Mods**.
+
+## Ciclo di sviluppo
+
+- Dopo aver modificato i file Lua, apri la console (tasto sotto Esc, di solito `\` o `ò` sulla tastiera italiana) e scrivi `luamod modtboi` per ricaricare la mod senza riavviare il gioco.
+- I messaggi di `Utils.Log` finiscono nella console e in `log.txt` (stessa cartella di `options.ini`): lì trovi anche gli errori Lua.
+- Le modifiche ai file XML in `content/` e alle risorse richiedono il riavvio del gioco.
+
+## Aggiungere un oggetto
+
+1. Aggiungi una voce in `content/items.xml` e, se serve, in `content/itempools.xml`.
+2. Metti lo sprite in `resources/gfx/items/collectibles/`.
+3. Registra l'ID in `scripts/core/constants.lua` con `Isaac.GetItemIdByName("Nome")`.
+4. Crea `scripts/items/nome_oggetto.lua` che restituisce una funzione `function(mod) ... end` con le callback, e includilo in `main.lua`.
+
+## Pubblicazione
+
+Usa il **ModUploader** incluso nella cartella `tools` del gioco. Al primo caricamento aggiunge un tag `<id>` a `metadata.xml`: va committato.
+
+## Documentazione utile
+
+- Documentazione API Lua: https://wofsauge.github.io/IsaacDocs/rep/
+- Repentogon (estensione opzionale dell'API): https://repentogon.com/
