@@ -58,7 +58,7 @@ Usa il **ModUploader** incluso nella cartella `tools` del gioco. Al primo carica
 - Pillola iniziale Hematemesis, data da `scripts/characters/matthias.lua` a inizio partita.
 - Grafica:
   - `resources/gfx/characters/costumes/character_matthias.png`: foglio del personaggio (Isaac con capelli castani e pustole).
-  - `character_matthias_{black,blue,green,grey,red,white}.png`: varianti di colore della pelle, usate dagli oggetti che cambiano colore (es. The Common Cold usa _green). Stessa mappatura dei colori di Isaac.
+  - `character_matthias_{black,blue,green,grey,red,white}.png`: varianti di colore della pelle, usate dagli oggetti che cambiano colore. `_green` e' uguale al foglio base: cosi' The Common Cold (oggetto iniziale) non rende Matthias verde.
   - `resources/gfx/characters/matthias_hair.anm2` + `costumes/matthias_hair.png`: capelli come costume sopra la testa (`content/costumes2.xml`).
   - `resources/gfx/ui/boss/playerportrait_matthias.png`: ritratto.
   - Da fare: `playerportraitbig_matthias.png` e `playername_matthias.png` (scritta del nome).
