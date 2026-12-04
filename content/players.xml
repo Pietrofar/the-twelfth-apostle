@@ -6,19 +6,21 @@
     armor   = cuori anima in mezzi cuori
     black   = cuori neri in mezzi cuori
     coins / bombs / keys = consumabili iniziali
-    items   = oggetti iniziali, ID separati da virgola (229 = Common Cold)
-    card / pill = carta o pillola iniziale (0 = nessuna)
+    items   = oggetti iniziali, ID separati da virgola (103 = The Common Cold)
+    card / pill = carta o pillola iniziale (0 = nessuna). Per Matthias pill resta 0:
+                  la pillola Hematemesis gliela da' scripts/characters/matthias.lua.
   Le statistiche (danno, velocita', lacrime, gittata, fortuna...) NON si mettono qui:
-  il gioco non le legge da players.xml. Si modificano in scripts/characters/mattia.lua.
+  il gioco non le legge da players.xml. Si modificano in scripts/characters/matthias.lua.
   I file grafici indicati sotto vanno ancora disegnati (vedi README).
 -->
 <players root="gfx/characters/costumes/" portraitroot="gfx/ui/boss/" nameimageroot="gfx/ui/boss/">
+	<!-- SPRITE DI PROVA: usa il foglio di Isaac del gioco; rimettere character_matthias.png quando lo sprite vero e' pronto -->
 	<player
-		name="Mattia"
-		skin="character_mattia.png"
+		name="Matthias"
+		skin="character_001_isaac.png"
 		costume="-1"
 		skinColor="-1"
-		hp="6"
+		hp="4"
 		armor="0"
 		black="0"
 		coins="0"
@@ -26,9 +28,9 @@
 		keys="0"
 		card="0"
 		pill="0"
-		items="229"
-		portrait="playerportrait_mattia.png"
-		bigportrait="playerportraitbig_mattia.png"
-		nameimage="playername_mattia.png"
+		items="103"
+		portrait="playerportrait_matthias.png"
+		bigportrait="playerportraitbig_matthias.png"
+		nameimage="playername_matthias.png"
 	/>
 </players>

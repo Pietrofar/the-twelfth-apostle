@@ -16,6 +16,6 @@ mod.Save.Init(mod)
 -- include("scripts.items.my_item")(mod)
 
 -- Personaggi
-include("scripts.characters.mattia")(mod)
+include("scripts.characters.matthias")(mod)
 
 mod.Utils.Log("caricata (v" .. mod.Constants.VERSION .. ")")
