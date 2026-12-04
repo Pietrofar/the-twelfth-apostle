@@ -3,5 +3,5 @@
      (come i capelli di Maddalena): servono perche' nel foglio del personaggio sopra la testa
      c'e' spazio solo per 2 pixel. Lo script li aggiunge con player:AddNullCostume. -->
 <costumes anm2root="gfx/">
-	<costume id="0" anm2path="characters/matthias_hair.anm2" type="none" />
+	<costume id="0" anm2path="characters/matthias_hair.anm2" type="none" priority="99" />
 </costumes>
