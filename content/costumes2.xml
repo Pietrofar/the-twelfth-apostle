@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Costumi della mod. I capelli di Matthias sono un "null costume" disegnato sopra la testa
+     (come i capelli di Maddalena): servono perche' nel foglio del personaggio sopra la testa
+     c'e' spazio solo per 2 pixel. Lo script li aggiunge con player:AddNullCostume. -->
+<costumes anm2root="gfx/">
+	<costume id="0" anm2path="characters/matthias_hair.anm2" type="none" />
+</costumes>

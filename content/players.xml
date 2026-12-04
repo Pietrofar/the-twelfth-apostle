@@ -11,13 +11,12 @@
                   la pillola Hematemesis gliela da' scripts/characters/matthias.lua.
   Le statistiche (danno, velocita', lacrime, gittata, fortuna...) NON si mettono qui:
   il gioco non le legge da players.xml. Si modificano in scripts/characters/matthias.lua.
-  I file grafici indicati sotto vanno ancora disegnati (vedi README).
+  Mancano ancora bigportrait e nameimage (vedi README).
 -->
 <players root="gfx/characters/costumes/" portraitroot="gfx/ui/boss/" nameimageroot="gfx/ui/boss/">
-	<!-- SPRITE DI PROVA: usa il foglio di Isaac del gioco; rimettere character_matthias.png quando lo sprite vero e' pronto -->
 	<player
 		name="Matthias"
-		skin="character_001_isaac.png"
+		skin="character_matthias.png"
 		costume="-1"
 		skinColor="-1"
 		hp="4"

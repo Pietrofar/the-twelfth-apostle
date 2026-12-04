@@ -17,9 +17,8 @@ local STATS = {
 -- Pillola iniziale: l'effetto viene forzato, cosi' e' sempre Hematemesis (ID 21).
 local STARTING_PILL = PillEffect.PILLEFFECT_HEMATEMESIS
 
--- SOLO PER PROVA: tinta verdognola (raffreddore) sul foglio di Isaac,
--- per distinguere Matthias finche' non c'e' lo sprite vero. Togliere poi.
-local TEST_TINT = Color(0.75, 1.0, 0.75, 1.0, 0, 0.05, 0)
+-- Capelli: costume disegnato sopra la testa (content/costumes2.xml)
+local HAIR_COSTUME = Isaac.GetCostumeIdByPath("gfx/characters/matthias_hair.anm2")
 
 return function(mod)
     local PLAYER_TYPE = Isaac.GetPlayerTypeByName("Matthias", false)
@@ -50,11 +49,11 @@ return function(mod)
         end
     end)
 
-    -- SOLO PER PROVA: applica TEST_TINT a Matthias ogni frame
-    -- (semplice e sicuro; copre il lampeggio rosso quando viene colpito)
-    mod:AddCallback(ModCallbacks.MC_POST_PLAYER_UPDATE, function(_, player)
-        if isMatthias(player) then
-            player.Color = TEST_TINT
+    -- Capelli di Matthias, aggiunti quando il personaggio viene creato
+    -- (anche quando si continua una partita)
+    mod:AddCallback(ModCallbacks.MC_POST_PLAYER_INIT, function(_, player)
+        if isMatthias(player) and HAIR_COSTUME ~= -1 then
+            player:AddNullCostume(HAIR_COSTUME)
         end
     end)
 

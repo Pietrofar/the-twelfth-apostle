@@ -55,6 +55,9 @@ Usa il **ModUploader** incluso nella cartella `tools` del gioco. Al primo carica
 
 - Dati iniziali (vita, consumabili, oggetti): `content/players.xml`. Parte con The Common Cold (ID 103).
 - Statistiche: tabella `STATS` in `scripts/characters/matthias.lua` (valori sommati a quelli di Isaac).
-- Grafica da disegnare (finché mancano il personaggio è invisibile e i ritratti sono vuoti):
-  - `resources/gfx/characters/costumes/character_matthias.png` (foglio del corpo, stesso formato di `character_001_isaac.png`)
-  - `resources/gfx/ui/boss/playerportrait_matthias.png`, `playerportraitbig_matthias.png`, `playername_matthias.png`
+- Pillola iniziale Hematemesis, data da `scripts/characters/matthias.lua` a inizio partita.
+- Grafica:
+  - `resources/gfx/characters/costumes/character_matthias.png`: foglio del personaggio (Isaac con capelli castani e pustole).
+  - `resources/gfx/characters/matthias_hair.anm2` + `costumes/matthias_hair.png`: capelli come costume sopra la testa (`content/costumes2.xml`).
+  - `resources/gfx/ui/boss/playerportrait_matthias.png`: ritratto.
+  - Da fare: `playerportraitbig_matthias.png` e `playername_matthias.png` (scritta del nome).
