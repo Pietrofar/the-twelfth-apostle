@@ -25,7 +25,9 @@ resources/
 ## Installazione per lo sviluppo
 
 1. Copia (o collega con un link simbolico) questa cartella dentro la cartella `mods` del gioco, con il nome indicato in `<directory>` di `metadata.xml` (`modtboi`):
-   - Windows: `C:\Program Files (x86)\Steam\steamapps\common\The Binding of Isaac Rebirth\mods\modtboi`
+   - Epic Games: `C:\Program Files\Epic Games\BoIRepentance\mods\modtboi`
+   - Steam: `C:\Program Files (x86)\Steam\steamapps\common\The Binding of Isaac Rebirth\mods\modtboi`
+   - Il modo più comodo è clonare il repository direttamente lì: `git clone https://github.com/Pietrofar/ModIsaac- modtboi`
 2. Abilita la console di debug: in `Documents\My Games\Binding of Isaac Repentance+\options.ini` (o `...Repentance\options.ini`) imposta `EnableDebugConsole=1`.
 3. Avvia il gioco e controlla che la mod sia attiva nel menu **Mods**.
 
@@ -44,7 +46,7 @@ resources/
 
 ## Pubblicazione
 
-Usa il **ModUploader** incluso nella cartella `tools` del gioco. Al primo caricamento aggiunge un tag `<id>` a `metadata.xml`: va committato.
+Su Steam usa il **ModUploader** incluso nella cartella `tools` del gioco (la versione Epic non supporta lo Steam Workshop). Al primo caricamento aggiunge un tag `<id>` a `metadata.xml`: va committato.
 
 ## Documentazione utile
 
