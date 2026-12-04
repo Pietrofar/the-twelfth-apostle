@@ -50,3 +50,11 @@ Usa il **ModUploader** incluso nella cartella `tools` del gioco. Al primo carica
 
 - Documentazione API Lua: https://wofsauge.github.io/IsaacDocs/rep/
 - Repentogon (estensione opzionale dell'API): https://repentogon.com/
+
+## Personaggio: Mattia
+
+- Dati iniziali (vita, consumabili, oggetti): `content/players.xml`. Parte con Common Cold (ID 229).
+- Statistiche: tabella `STATS` in `scripts/characters/mattia.lua` (valori sommati a quelli di Isaac).
+- Grafica da disegnare (finché mancano il personaggio è invisibile e i ritratti sono vuoti):
+  - `resources/gfx/characters/costumes/character_mattia.png` (foglio del corpo, stesso formato di `character_001_isaac.png`)
+  - `resources/gfx/ui/boss/playerportrait_mattia.png`, `playerportraitbig_mattia.png`, `playername_mattia.png`
