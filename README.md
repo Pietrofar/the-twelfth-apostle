@@ -63,3 +63,14 @@ resources/gfx/
 
 - Lua API documentation: https://wofsauge.github.io/IsaacDocs/rep/
 - REPENTOGON: https://repentogon.com/
+
+## Credits
+
+- Created by [Pietrofar](https://github.com/Pietrofar).
+- Matthias's sprites and portraits are based on the original character art of *The Binding of Isaac* by Edmund McMillen and Nicalis.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE).
+
+Graphics derived from *The Binding of Isaac* are not covered by this license: the game and its assets belong to their respective owners. This is an unofficial fan-made mod and is not affiliated with or endorsed by Edmund McMillen or Nicalis.
