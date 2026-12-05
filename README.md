@@ -27,7 +27,6 @@ To see Matthias's completion marks on the character select screen you need **[RE
 
    Make sure `main.lua` and `metadata.xml` are directly inside `mods\thetwelfthapostle`, not in a subfolder.
 4. **Start the game**, open the **Mods** menu and check that **The Twelfth Apostle** is enabled.
-5. On the character select screen, scroll the wheel to **Matthias**.
 
 To update, replace the folder with the new version (or run `git pull` inside it) and restart the game.
 
