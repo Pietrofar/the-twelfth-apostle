@@ -58,9 +58,6 @@ resources/gfx/
 - Changes to XML files in `content/` and to graphics require a full restart of the game.
 - Logs and Lua errors are written to `log.txt`, in the same folder as `options.ini`.
 
-### Publishing
-
-Use the **ModUploader** in the game's `tools` folder. On the first upload it adds an `<id>` tag to `metadata.xml`, which should be committed.
 
 ### Useful links
 
