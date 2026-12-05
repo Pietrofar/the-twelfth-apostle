@@ -1,72 +1,72 @@
 # Mod Tboi
 
-Mod per **The Binding of Isaac: Repentance / Repentance+**.
+A mod for **The Binding of Isaac: Repentance / Repentance+** that adds a new playable character: **Matthias**.
 
-## Struttura
+## Matthias
+
+Matthias is the apostle chosen by casting lots to take the place of Judas. Fittingly, he is a sickly character who leans on luck.
+
+- **Health:** 2 red hearts
+- **Starting items:** The Common Cold, 1 bomb
+- **Starting pill:** Hematemesis, already identified
+- **Stats compared to Isaac:** Damage -0.5, Tears +0.5, Luck +4
+- **Look:** Isaac with short messy brown hair and red pimples. Skin-color items work as usual (black, blue, red, grey, white and green variants are included), except The Common Cold, which does not turn him green.
+- **Menu:** his own portrait on the character wheel and his own page with name and stats on the character select screen.
+
+### Completion marks
+
+To see Matthias's completion marks on the character select screen you need **[REPENTOGON](https://repentogon.com/)**, which adds completion marks for modded characters. REPENTOGON only works with the **Steam** version of Repentance+ (according to its FAQ, the Epic and GOG versions are not supported). Without it the mod works normally, but Matthias's completion marks are not shown.
+
+## Installation
+
+1. **Download the mod.** On GitHub click **Code → Download ZIP** and extract it, or clone the repository:
+   ```
+   git clone https://github.com/Pietrofar/ModIsaac-.git modtboi
+   ```
+2. **Name the folder `modtboi`.** The extracted ZIP folder is called something like `ModIsaac--main`: rename it to `modtboi`.
+3. **Copy it into the game's `mods` folder:**
+   - Steam: `C:\Program Files (x86)\Steam\steamapps\common\The Binding of Isaac Rebirth\mods\modtboi`
+   - Epic Games: `C:\Program Files\Epic Games\BoIRepentance\mods\modtboi`
+
+   Make sure `main.lua` and `metadata.xml` are directly inside `mods\modtboi`, not in a subfolder.
+4. **Start the game**, open the **Mods** menu and check that **Mod Tboi** is enabled.
+5. On the character select screen, scroll the wheel to **Matthias**.
+
+To update, replace the folder with the new version (or run `git pull` inside it) and restart the game.
+
+## For developers
+
+### Structure
 
 ```
-metadata.xml            Nome, cartella, versione e visibilità della mod (usato da Steam Workshop)
-main.lua                Punto di ingresso: registra la mod e carica gli script
+metadata.xml                 Mod name, folder, version and visibility
+main.lua                     Entry point: registers the mod and loads the scripts
 scripts/
-  core/
-    constants.lua       Costanti e ID dei contenuti personalizzati
-    utils.lua           Funzioni di utilità (log, lista giocatori, ...)
-    save.lua            Salvataggio dati con mod:SaveData / mod:LoadData
-  items/                Uno script per ogni oggetto personalizzato
+  core/                      Constants, utilities and save data
+  characters/matthias.lua    Matthias: stats, starting pill, hair costume, Common Cold skin
+  items/                     One script per custom item
 content/
-  items.xml             Definizione degli oggetti personalizzati
-  itempools.xml         In quali pool compaiono gli oggetti
-resources/
-  gfx/items/collectibles/  Sprite degli oggetti
-  sfx/                  Effetti sonori
-  music/                Musiche
+  players.xml                Matthias's starting health, items and sprites
+  costumes2.xml              Hair costume
+  gfx/                       Character select wheel portrait and menu page
+  items.xml, itempools.xml   Custom items and item pools
+resources/gfx/
+  characters/                Matthias's sprite sheets and hair costume
+  ui/boss/                   Matthias's portrait
 ```
 
-## Installazione per lo sviluppo
+### Workflow
 
-1. Copia (o collega con un link simbolico) questa cartella dentro la cartella `mods` del gioco, con il nome indicato in `<directory>` di `metadata.xml` (`modtboi`):
-   - Windows: `C:\Program Files (x86)\Steam\steamapps\common\The Binding of Isaac Rebirth\mods\modtboi`
-2. Abilita la console di debug: in `Documents\My Games\Binding of Isaac Repentance+\options.ini` (o `...Repentance\options.ini`) imposta `EnableDebugConsole=1`.
-3. Avvia il gioco e controlla che la mod sia attiva nel menu **Mods**.
+- Enable the debug console: set `EnableDebugConsole=1` in `options.ini` (in `Documents\My Games\Binding of Isaac Repentance+`, or `Repentance+ (Epic)` for the Epic version).
+- After editing Lua files, type `luamod modtboi` in the console to reload the mod without restarting.
+- Changes to XML files in `content/` and to graphics require a full restart of the game.
+- Logs and Lua errors are written to `log.txt`, in the same folder as `options.ini`.
 
-## Ciclo di sviluppo
+### Publishing
 
-- Dopo aver modificato i file Lua, apri la console (tasto sotto Esc, di solito `\` o `ò` sulla tastiera italiana) e scrivi `luamod modtboi` per ricaricare la mod senza riavviare il gioco.
-- I messaggi di `Utils.Log` finiscono nella console e in `log.txt` (stessa cartella di `options.ini`): lì trovi anche gli errori Lua.
-- Le modifiche ai file XML in `content/` e alle risorse richiedono il riavvio del gioco.
+Use the **ModUploader** in the game's `tools` folder. On the first upload it adds an `<id>` tag to `metadata.xml`, which should be committed.
 
-## Aggiungere un oggetto
+### Useful links
 
-1. Aggiungi una voce in `content/items.xml` e, se serve, in `content/itempools.xml`.
-2. Metti lo sprite in `resources/gfx/items/collectibles/`.
-3. Registra l'ID in `scripts/core/constants.lua` con `Isaac.GetItemIdByName("Nome")`.
-4. Crea `scripts/items/nome_oggetto.lua` che restituisce una funzione `function(mod) ... end` con le callback, e includilo in `main.lua`.
-
-## Pubblicazione
-
-Usa il **ModUploader** incluso nella cartella `tools` del gioco. Al primo caricamento aggiunge un tag `<id>` a `metadata.xml`: va committato.
-
-## Documentazione utile
-
-- Documentazione API Lua: https://wofsauge.github.io/IsaacDocs/rep/
-- Repentogon (estensione opzionale dell'API): https://repentogon.com/
-
-## Personaggio: Matthias
-
-- Dati iniziali (vita, consumabili, oggetti): `content/players.xml`. Parte con The Common Cold (ID 103).
-- Statistiche: tabella `STATS` in `scripts/characters/matthias.lua` (valori sommati a quelli di Isaac).
-- Pillola iniziale Hematemesis, data da `scripts/characters/matthias.lua` a inizio partita.
-- Grafica:
-  - `resources/gfx/characters/costumes/character_matthias.png`: foglio del personaggio (Isaac con capelli castani e pustole).
-  - `character_matthias_{black,blue,green,grey,red,white}.png`: varianti di colore della pelle, usate dagli oggetti che cambiano colore. Solo per The Common Cold lo script toglie il costume dell'oggetto, cosi' Matthias non diventa verde.
-  - `resources/gfx/characters/matthias_hair.anm2` + `costumes/matthias_hair.png`: capelli come costume sopra la testa (`content/costumes2.xml`).
-  - `resources/gfx/ui/boss/playerportrait_matthias.png`: ritratto.
-  - `content/gfx/characterportraits.anm2` + `characterportrait_matthias.png`: disegno nella ruota della selezione personaggio.
-  - `content/gfx/charactermenu.anm2` + `charactermenu_matthias.png`: pagina della selezione con nome, vita, velocità e danno.
-  - Da fare: `playerportraitbig_matthias.png` e `playername_matthias.png` (scritta del nome).
-
-### Completion mark
-
-Per vedere i completion mark di Matthias nella selezione del personaggio serve **REPENTOGON** (https://repentogon.com/), che aggiunge i completion mark ai personaggi delle mod.
-REPENTOGON funziona solo con la versione **Steam** di Repentance+ (secondo le sue FAQ non supporta Epic e GOG).
-Senza REPENTOGON la mod funziona normalmente, ma i completion mark di Matthias non si vedono.
+- Lua API documentation: https://wofsauge.github.io/IsaacDocs/rep/
+- REPENTOGON: https://repentogon.com/
