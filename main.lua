@@ -1,4 +1,4 @@
-local mod = RegisterMod("Mod Tboi", 1)
+local mod = RegisterMod("The Twelfth Apostle", 1)
 
 ModTboi = mod
 

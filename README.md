@@ -1,4 +1,4 @@
-# Mod Tboi
+# The Twelfth Apostle
 
 A mod for **The Binding of Isaac: Repentance / Repentance+** that adds a new playable character: **Matthias**.
 
@@ -9,9 +9,6 @@ Matthias is the apostle chosen by casting lots to take the place of Judas. Fitti
 - **Health:** 2 red hearts
 - **Starting items:** The Common Cold, 1 bomb
 - **Starting pill:** Hematemesis, already identified
-- **Stats compared to Isaac:** Damage -0.5, Tears +0.5, Luck +4
-- **Look:** Isaac with short messy brown hair and red pimples. Skin-color items work as usual (black, blue, red, grey, white and green variants are included), except The Common Cold, which does not turn him green.
-- **Menu:** his own portrait on the character wheel and his own page with name and stats on the character select screen.
 
 ### Completion marks
 
@@ -29,7 +26,7 @@ To see Matthias's completion marks on the character select screen you need **[RE
    - Epic Games: `C:\Program Files\Epic Games\BoIRepentance\mods\modtboi`
 
    Make sure `main.lua` and `metadata.xml` are directly inside `mods\modtboi`, not in a subfolder.
-4. **Start the game**, open the **Mods** menu and check that **Mod Tboi** is enabled.
+4. **Start the game**, open the **Mods** menu and check that **The Twelfth Apostle** is enabled.
 5. On the character select screen, scroll the wheel to **Matthias**.
 
 To update, replace the folder with the new version (or run `git pull` inside it) and restart the game.

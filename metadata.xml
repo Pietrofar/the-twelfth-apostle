@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <metadata>
-	<name>Mod Tboi</name>
+	<name>The Twelfth Apostle</name>
 	<directory>modtboi</directory>
-	<description>Mod per The Binding of Isaac: Repentance / Repentance+.</description>
+	<description>The Binding of Isaac: Repentance / Repentance+ mod that adds Matthias, the twelfth apostle, as a playable character.</description>
 	<version>0.1.0</version>
 	<visibility>Private</visibility>
 	<tag id="Lua"/>

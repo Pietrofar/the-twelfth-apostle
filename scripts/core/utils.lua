@@ -1,6 +1,6 @@
 local Utils = {}
 
-local PREFIX = "[Mod Tboi] "
+local PREFIX = "[The Twelfth Apostle] "
 
 function Utils.Log(msg)
     msg = PREFIX .. tostring(msg)
