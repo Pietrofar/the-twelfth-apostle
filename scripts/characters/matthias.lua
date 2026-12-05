@@ -1,14 +1,14 @@
 -- Matthias: l'apostolo scelto tirando a sorte al posto di Giuda.
 -- Inizia con The Common Cold (impostato in content/players.xml)
--- e con la pillola Hematemesis (data qui sotto, in MC_POST_GAME_STARTED).
+-- e con la pillola Hematemesis gia' identificata (data qui sotto, in MC_POST_GAME_STARTED).
 --
 -- STATISTICHE: modifica la tabella STATS qui sotto.
 -- Ogni valore si SOMMA alle statistiche base di Isaac (0 = uguale a Isaac).
 -- Esempi: Damage = 0.5 -> +0.5 danno; Speed = -0.1 -> un po' piu' lento.
 local STATS = {
     Damage    = -0.5,    -- danno
-    Speed     = -0.3,    -- velocita' di movimento
-    Tears     = 0,    -- lacrime al secondo (positivo = spara piu' veloce)
+    Speed     = 0,    -- velocita' di movimento
+    Tears     = 0.5,    -- lacrime al secondo (positivo = spara piu' veloce)
     Range     = 0,    -- gittata (in unita' di gioco, 40 = una casella)
     ShotSpeed = 0,    -- velocita' delle lacrime
     Luck      = 4,    -- fortuna
@@ -81,6 +81,8 @@ return function(mod)
             if isMatthias(player) then
                 local color = Game():GetItemPool():ForceAddPillEffect(STARTING_PILL)
                 player:AddPill(color)
+                -- Pillola gia' identificata: in basso a destra si legge subito "Hematemesis"
+                Game():GetItemPool():IdentifyPill(color)
             end
         end
     end)

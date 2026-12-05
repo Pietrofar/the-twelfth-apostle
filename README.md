@@ -61,4 +61,12 @@ Usa il **ModUploader** incluso nella cartella `tools` del gioco. Al primo carica
   - `character_matthias_{black,blue,green,grey,red,white}.png`: varianti di colore della pelle, usate dagli oggetti che cambiano colore. Solo per The Common Cold lo script toglie il costume dell'oggetto, cosi' Matthias non diventa verde.
   - `resources/gfx/characters/matthias_hair.anm2` + `costumes/matthias_hair.png`: capelli come costume sopra la testa (`content/costumes2.xml`).
   - `resources/gfx/ui/boss/playerportrait_matthias.png`: ritratto.
+  - `content/gfx/characterportraits.anm2` + `characterportrait_matthias.png`: disegno nella ruota della selezione personaggio.
+  - `content/gfx/charactermenu.anm2` + `charactermenu_matthias.png`: pagina della selezione con nome, vita, velocità e danno.
   - Da fare: `playerportraitbig_matthias.png` e `playername_matthias.png` (scritta del nome).
+
+### Completion mark
+
+Per vedere i completion mark di Matthias nella selezione del personaggio serve **REPENTOGON** (https://repentogon.com/), che aggiunge i completion mark ai personaggi delle mod.
+REPENTOGON funziona solo con la versione **Steam** di Repentance+ (secondo le sue FAQ non supporta Epic e GOG).
+Senza REPENTOGON la mod funziona normalmente, ma i completion mark di Matthias non si vedono.
