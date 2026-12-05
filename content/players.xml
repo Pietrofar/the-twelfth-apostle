@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  Personaggi della mod.
-  Valori da modificare (tutti segnaposto):
-    hp      = cuori rossi in MEZZI cuori (6 = 3 cuori)
-    armor   = cuori anima in mezzi cuori
-    black   = cuori neri in mezzi cuori
-    coins / bombs / keys = consumabili iniziali
-    items   = oggetti iniziali, ID separati da virgola (103 = The Common Cold)
-    card / pill = carta o pillola iniziale (0 = nessuna). Per Matthias pill resta 0:
-                  la pillola Hematemesis gliela da' scripts/characters/matthias.lua.
-  Le statistiche (danno, velocita', lacrime, gittata, fortuna...) NON si mettono qui:
-  il gioco non le legge da players.xml. Si modificano in scripts/characters/matthias.lua.
-  Mancano ancora bigportrait e nameimage (vedi README).
--->
 <players root="gfx/characters/costumes/" portraitroot="gfx/ui/boss/" nameimageroot="gfx/ui/boss/">
 	<player
 		name="Matthias"

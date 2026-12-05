@@ -1,12 +1,10 @@
--- Salvataggio dei dati della mod con mod:SaveData / mod:LoadData (formato JSON).
 local json = require("json")
 
 local Save = {}
 
--- Dati di default: aggiungi qui i campi da salvare.
 local DEFAULTS = {
-    run = {},       -- dati della partita in corso (azzerati a ogni nuova run)
-    settings = {},  -- impostazioni persistenti
+    run = {},
+    settings = {},
 }
 
 Save.Data = nil

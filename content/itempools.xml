@@ -1,8 +1,2 @@
 <ItemPools>
-	<!--
-	Esempio: aggiunge "My Item" alla pool della stanza del tesoro.
-	<Pool Name="treasure">
-		<Item Name="My Item" Weight="1" DecreaseBy="1" RemoveOn="0.1" />
-	</Pool>
-	-->
 </ItemPools>
