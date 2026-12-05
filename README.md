@@ -8,7 +8,7 @@ Matthias is the apostle chosen by casting lots to take the place of Judas. Fitti
 
 - **Health:** 2 red hearts
 - **Starting items:** The Common Cold, 1 bomb
-- **Starting pill:** Hematemesis, already identified
+- **Starting pill:** Hematemesis
 
 ### Completion marks
 
