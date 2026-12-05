@@ -66,7 +66,6 @@ resources/gfx/
 
 ## Credits
 
-- Created by [Pietrofar](https://github.com/Pietrofar).
 - Matthias's sprites and portraits are based on the original character art of *The Binding of Isaac* by Edmund McMillen and Nicalis.
 
 ## License
