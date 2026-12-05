@@ -1,6 +1,6 @@
 local mod = RegisterMod("The Twelfth Apostle", 1)
 
-ModTboi = mod
+TwelfthApostle = mod
 
 mod.Constants = include("scripts.core.constants")
 mod.Utils = include("scripts.core.utils")

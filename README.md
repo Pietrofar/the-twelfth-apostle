@@ -18,14 +18,14 @@ To see Matthias's completion marks on the character select screen you need **[RE
 
 1. **Download the mod.** On GitHub click **Code → Download ZIP** and extract it, or clone the repository:
    ```
-   git clone https://github.com/Pietrofar/ModIsaac-.git modtboi
+   git clone https://github.com/Pietrofar/the-twelfth-apostle.git thetwelfthapostle
    ```
-2. **Name the folder `modtboi`.** The extracted ZIP folder is called something like `ModIsaac--main`: rename it to `modtboi`.
+2. **Name the folder `thetwelfthapostle`.** The extracted ZIP folder is called something like `the-twelfth-apostle-main`: rename it to `thetwelfthapostle`.
 3. **Copy it into the game's `mods` folder:**
-   - Steam: `C:\Program Files (x86)\Steam\steamapps\common\The Binding of Isaac Rebirth\mods\modtboi`
-   - Epic Games: `C:\Program Files\Epic Games\BoIRepentance\mods\modtboi`
+   - Steam: `C:\Program Files (x86)\Steam\steamapps\common\The Binding of Isaac Rebirth\mods\thetwelfthapostle`
+   - Epic Games: `C:\Program Files\Epic Games\BoIRepentance\mods\thetwelfthapostle`
 
-   Make sure `main.lua` and `metadata.xml` are directly inside `mods\modtboi`, not in a subfolder.
+   Make sure `main.lua` and `metadata.xml` are directly inside `mods\thetwelfthapostle`, not in a subfolder.
 4. **Start the game**, open the **Mods** menu and check that **The Twelfth Apostle** is enabled.
 5. On the character select screen, scroll the wheel to **Matthias**.
 
@@ -55,7 +55,7 @@ resources/gfx/
 ### Workflow
 
 - Enable the debug console: set `EnableDebugConsole=1` in `options.ini` (in `Documents\My Games\Binding of Isaac Repentance+`, or `Repentance+ (Epic)` for the Epic version).
-- After editing Lua files, type `luamod modtboi` in the console to reload the mod without restarting.
+- After editing Lua files, type `luamod thetwelfthapostle` in the console to reload the mod without restarting.
 - Changes to XML files in `content/` and to graphics require a full restart of the game.
 - Logs and Lua errors are written to `log.txt`, in the same folder as `options.ini`.
 
